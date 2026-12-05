@@ -4,3 +4,5 @@ build/
 dist/
 *.spec
 _backup/
+release_tmp/
+*.zip

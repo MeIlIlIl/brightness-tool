@@ -6,6 +6,13 @@ Windows 双屏亮度调节工具，外观模仿系统音量面板。
 
 ![界面](docs/screenshot.png)
 
+## 下载
+
+**[BrightnessTool-v1.0.0-x64.zip](https://github.com/MeIlIlIl/brightness-tool/releases/download/v1.0.0/BrightnessTool-v1.0.0-x64.zip)** — 解压后双击 `BrightnessTool.exe` 即可，无需安装 Python。
+
+- 系统要求：Windows 10 / 11（64 位）
+- 单文件，7.1 MB，无第三方依赖
+
 ## 功能
 
 - 两块屏独立调节亮度
